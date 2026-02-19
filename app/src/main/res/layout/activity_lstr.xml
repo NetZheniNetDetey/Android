@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LstrActivity"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:src="@drawable/lstr_icon"
+            style="@style/logo"/>
+
+        <TextView
+            android:textSize="12pt"
+            style="@style/text_article"
+            android:text="@string/lstr_header"/>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/lstr_big"/>
+
+            <TextView
+                android:textColor="@color/red"
+                style="@style/text_article"
+                android:text="@string/lstr_description"/>
+        </LinearLayout>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/lstr_text"/>
+
+        <ImageView
+            style="@style/image"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/lstr_blue_white"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/lstr_text_2"/>
+
+        <TextView
+            android:textSize="12pt"
+            android:textColor="@color/red"
+            style="@style/text_article"
+            android:layout_marginBottom="20dp"
+            android:text="@string/lstr_512_header"/>
+
+        <ImageView
+            style="@style/image"
+            android:src="@drawable/elster_512"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:layout_marginTop="20dp"
+            android:text="@string/lstr_512_description"/>
+
+        <ImageView
+            style="@style/image"
+            android:src="@drawable/elster_start"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/lstr_512_story"/>
+
+        <ImageView
+            style="@style/image"
+            android:src="@drawable/elster_end"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/lstr_512_past"/>
+
+        <ImageView
+            style="@style/image"
+            android:src="@drawable/elster_and_ariana"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/lstr_512_past_end"/>
+    </LinearLayout>
+</ScrollView>

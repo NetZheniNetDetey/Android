@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    style="@style/main_layout"
+    tools:context=".PoliticsActivity">
+
+    <ImageView
+        style="@style/logo"/>
+
+    <TextView
+        android:id="@+id/main_header"
+        style="@style/text"
+        android:text="@string/politics_header"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp"/>
+
+    <GridLayout
+        android:id="@+id/tools_grid"
+        style="@style/grid"
+        android:layout_marginTop="70dp"
+        android:columnCount="2">
+
+        <LinearLayout
+            android:id="@+id/nation_layout"
+            style="@style/weapons_layout">
+
+            <ImageButton
+                android:id="@+id/nation_button"
+                style="@style/image_button"
+                android:src="@drawable/nation"/>
+
+            <TextView
+                style="@style/text"
+                android:layout_width="wrap_content"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp"
+                android:text="@string/nation_button" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/empire_layout"
+            style="@style/weapons_layout">
+
+            <ImageButton
+                android:id="@+id/empire_button"
+                style="@style/image_button"
+                android:src="@drawable/empire"/>
+
+            <TextView
+                style="@style/text"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp"
+                android:text="@string/empire_button" />
+        </LinearLayout>
+    </GridLayout>
+</LinearLayout>

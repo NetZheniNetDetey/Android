@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".StarCorruptedActivity"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:src="@drawable/adlr_icon"
+            style="@style/logo"/>
+
+        <TextView
+            android:textSize="12pt"
+            style="@style/text_article"
+            android:text="@string/adlr_corrupted_header"/>
+
+        <ImageView
+            style="@style/image"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/adlr_corrupted_big"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/adlr_corrupted"/>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:layout_marginBottom="20dp"
+                android:src="@drawable/adlr_corrupted_elevator"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/adlr_corrupted_isa"/>
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/adler_corrupted_isa"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/adlr_corrupted_gate"/>
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/adlr_corrupted_gate"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/adlr_corrupted_mask"/>
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/adlr_corrupted_mask"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/adlr_corrupted_final"/>
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/adlr_corrupted_final"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/adlr_corrupted_dorm"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

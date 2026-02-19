@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ItemsActivity"
+    android:orientation="vertical"
+    android:background="@color/black">
+
+    <ImageView
+        android:id="@+id/start_logo"
+        style="@style/logo"/>
+
+    <TextView
+        android:id="@+id/main_header"
+        style="@style/text"
+        android:text="@string/items_header"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/consumables_button"
+        style="@style/button"
+        android:layout_marginTop="35dp"
+        android:layout_marginBottom="35dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:text="@string/consumable_button"/>
+
+    <Button
+        android:id="@+id/weapons_button"
+        style="@style/button"
+        android:layout_marginTop="35dp"
+        android:layout_marginBottom="35dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:text="@string/weapons_button"/>
+
+    <Button
+        android:id="@+id/tools_button"
+        style="@style/button"
+        android:layout_marginTop="35dp"
+        android:layout_marginBottom="35dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:text="@string/tools_button"/>
+</LinearLayout>

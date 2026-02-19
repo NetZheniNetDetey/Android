@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    style="@style/main_layout"
+    tools:context=".LocationsActivity">
+
+    <ImageView
+        android:id="@+id/start_logo"
+        style="@style/logo"/>
+
+    <TextView
+        android:id="@+id/locations_header"
+        style="@style/text"
+        android:text="@string/locations_header"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/penrose_button"
+        style="@style/button"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:text="@string/penrose_button"/>
+
+    <Button
+        android:id="@+id/sierpinski_button"
+        style="@style/button"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="30dp"
+        android:text="@string/sierpinski_button"/>
+
+    <Button
+        android:id="@+id/nowhere_button"
+        style="@style/button"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="30dp"
+        android:text="@string/nowhene_button"/>
+
+    <Button
+        android:id="@+id/rotfront_button"
+        style="@style/button"
+        android:layout_marginTop="30dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:text="@string/rotfront_c_button"/>
+</LinearLayout>

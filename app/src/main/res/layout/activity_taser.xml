@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".TaserActivity"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:src="@drawable/taser_icon"
+            style="@style/logo"/>
+
+        <TextView
+            android:textSize="12pt"
+            style="@style/text_article"
+            android:text="@string/taser_header"/>
+
+        <ImageView
+            style="@style/image"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="15dp"
+            android:src="@drawable/taser_big"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/taser_text"/>
+    </LinearLayout>
+</ScrollView>

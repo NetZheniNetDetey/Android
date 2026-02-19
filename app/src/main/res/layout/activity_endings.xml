@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".EndingsActivity"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            style="@style/logo"/>
+
+        <TextView
+            style="@style/text"
+            android:text="@string/Endings_header"/>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/false_ending"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/false_ending"/>
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/promise_ending"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/promise_ending"/>
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/memory_ending"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/memory_ending"/>
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/leave_ending"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/leave_ending"/>
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/artifact_ending"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/artifact_ending_first"/>
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/artifact_ending_first_key"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/artifact_ending_second"/>
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/artifact_ending_second_key"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/artifact_ending_third"/>
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/artifact_ending_third_key"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/artifact_ending_code"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

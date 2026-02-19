@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CreditsActivity"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:src="@drawable/rose_engine"
+            style="@style/logo"/>
+
+        <TextView
+            android:textSize="12pt"
+            style="@style/text_article"
+            android:text="@string/credits"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/credits_rose_engine"
+            android:layout_marginBottom="20dp"/>
+
+        <ImageView
+            style="@style/image"
+            android:src="@drawable/rose_engine_logo"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/credits_app"
+            android:layout_marginTop="20dp"/>
+    </LinearLayout>
+</ScrollView>

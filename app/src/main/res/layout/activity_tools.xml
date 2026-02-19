@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ToolsActivity"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".MainMenuActivity"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/start_logo"
+            style="@style/logo"/>
+
+        <TextView
+            android:id="@+id/main_header"
+            style="@style/text"
+            android:text="@string/tools_header"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"/>
+
+        <GridLayout
+            android:id="@+id/tools_grid"
+            style="@style/grid"
+            android:columnCount="2">
+
+            <LinearLayout
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/autoinjector_button"
+                    style="@style/image_button"
+                    android:src="@drawable/autoinjector_mini" />
+
+                <TextView
+                    style="@style/text"
+                    android:layout_width="wrap_content"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp"
+                    android:text="@string/auto_injector" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/flashlight_button"
+                    style="@style/image_button"
+                    android:src="@drawable/flashlight"/>
+
+                <TextView
+                    style="@style/text"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp"
+                    android:text="@string/flashlight" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/taser_button"
+                    style="@style/image_button"
+                    android:src="@drawable/taser"/>
+
+                <TextView
+                    style="@style/text"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp"
+                    android:text="@string/taser" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/radio_button"
+                    style="@style/image_button"
+                    android:layout_width="145dp"
+                    android:src="@drawable/radio"/>
+
+                <TextView
+                    style="@style/text"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp"
+                    android:text="@string/radio" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/termit_button"
+                    style="@style/image_button"
+                    android:layout_width="145dp"
+                    android:src="@drawable/termit"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/termit"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/eidetic_button"
+                    style="@style/image_button"
+                    android:layout_width="wrap_content"
+                    android:src="@drawable/eidetic_model" />
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/eidetic_model" />
+            </LinearLayout>
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>

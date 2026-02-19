@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RifleActivity"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:src="@drawable/rifle_icon"
+            style="@style/logo"/>
+
+        <TextView
+            android:textSize="12pt"
+            style="@style/text_article"
+            android:text="@string/rifle"/>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/rifle_big"/>
+
+            <TextView
+                android:textColor="@color/red"
+                style="@style/text_article"
+                android:text="@string/rifle_description"/>
+        </LinearLayout>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/rifle_location_1"/>
+
+        <ImageView
+            style="@style/image"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/rifle_location"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/rifle_location_2"/>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:layout_marginBottom="20dp"
+                android:src="@drawable/rifle_location_2"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/rifle_text"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

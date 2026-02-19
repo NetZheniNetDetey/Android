@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SignalisGuide"
+        tools:targetApi="33">
+        <activity
+            android:name=".ChimeraActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FlkrCorruptedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".KlbrCorruptedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdlrCorruptedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StcrCorruptedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StarCorruptedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MnhrCorruptedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ArarCorruptedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EulrCorruptedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FlkrActivity"
+            android:exported="false" />
+        <activity
+            android:name=".KlbrActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdlrActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StcrActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StarActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LstrActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MnhrActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ArarActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EulrActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CreditsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EideticActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TermitActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RadioActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TaserActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FlashlightActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SubmachineGunActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RifleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FlareGunActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RevolverActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ShotgunActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PistolActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AutoinjectorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RepairSprayPlusActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RepairSprayActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RepairPatchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RotfrontSectorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NowhereActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SierpinskiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Penrose512Activity"
+            android:exported="false" />
+        <activity
+            android:name=".OortCloudActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LengActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HeimatActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RotfrontActivity"
+            android:exported="false" />
+        <activity
+            android:name=".KitezhActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VinetaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BuyanActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BioresonanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmpireActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ErikaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".IsaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ArianeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AlinaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EndingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AchievementsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GeshtaltsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PoliticsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SolarSystemActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LocationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WorldActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ToolsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WeaponsListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ConsumableActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ItemsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CorruptedList"
+            android:exported="false" />
+        <activity
+            android:name=".ReplikasList"
+            android:exported="false" />
+        <activity
+            android:name=".MainMenuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".Main" />
+    </application>
+
+</manifest>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SolarSystemActivity"
+    android:background="@color/black">
+    <LinearLayout
+        style="@style/main_layout">
+
+        <ImageView
+            android:id="@+id/start_logo"
+            style="@style/logo"/>
+
+        <TextView
+            android:id="@+id/solar_system_header"
+            style="@style/text"
+            android:text="@string/solar_system_header"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/buyan_button"
+            style="@style/button"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/buyan_button"/>
+        <Button
+            android:id="@+id/vineta_button"
+            style="@style/button"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/vineta_button"/>
+        <Button
+            android:id="@+id/kitezh_button"
+            style="@style/button"
+            android:layout_marginTop="10dp"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/kitezh_button"/>
+        <Button
+            android:id="@+id/rotfront_button"
+            style="@style/button"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/rotfront_button"/>
+        <Button
+            android:id="@+id/heimat_button"
+            style="@style/button"
+            android:layout_marginTop="10dp"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/heimat_button"/>
+        <Button
+            android:id="@+id/leng_button"
+            style="@style/button"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/leng_button"/>
+        <Button
+            android:id="@+id/oort_cloud_button"
+            style="@style/button"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/oort_cloud_button"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ArarCorruptedActivity"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:src="@drawable/arar_icon"
+            style="@style/logo"/>
+
+        <TextView
+            android:textSize="12pt"
+            style="@style/text_article"
+            android:text="@string/arar_header"/>
+
+        <ImageView
+            style="@style/image"
+            android:src="@drawable/arar_corrupted_big"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/eulr_corrupted"/>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:layout_marginBottom="20dp"
+                android:src="@drawable/arar_corrupted_front"/>
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/arar_corrupted_back"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

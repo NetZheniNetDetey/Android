@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.coms/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ReplikasList"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:id="@+id/replikas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/start_logo"
+            style="@style/logo"/>
+
+        <TextView
+            android:id="@+id/main_header"
+            style="@style/text"
+            android:text="@string/replikas_header"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"/>
+
+        <GridLayout
+            android:id="@+id/replikas_grid"
+            style="@style/grid"
+            android:columnCount="3">
+
+            <LinearLayout
+                android:id="@+id/eulr_layout"
+                style="@style/replikas_layout">
+
+                <ImageButton
+                    android:id="@+id/eulr_button"
+                    style="@style/image_button"
+                    android:src="@drawable/eulr"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/replikas_EULR"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/arar_layout"
+                style="@style/replikas_layout">
+
+                <ImageButton
+                    android:id="@+id/arar_button"
+                    style="@style/image_button"
+                    android:src="@drawable/arar"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/replikas_ARAR"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/mnhr_layout"
+                style="@style/replikas_layout">
+
+                <ImageButton
+                    android:id="@+id/mnhr_button"
+                    style="@style/image_button"
+                    android:src="@drawable/mnhr"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/replikas_MNHR"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/lstr_layout"
+                style="@style/replikas_layout">
+
+                <ImageButton
+                    android:id="@+id/lstr_button"
+                    style="@style/image_button"
+                    android:src="@drawable/lstr"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/replikas_LSTR"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/star_layout"
+                style="@style/replikas_layout">
+
+                <ImageButton
+                    android:id="@+id/star_button"
+                    style="@style/image_button"
+                    android:src="@drawable/star"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/replikas_STAR"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/stcr_layout"
+                style="@style/replikas_layout">
+
+                <ImageButton
+                    android:id="@+id/stcr_button"
+                    style="@style/image_button"
+                    android:src="@drawable/stcr"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/replikas_STCR"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/adlr_layout"
+                style="@style/replikas_layout">
+
+                <ImageButton
+                    android:id="@+id/adlr_button"
+                    style="@style/image_button"
+                    android:src="@drawable/adlr"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/replikas_ADLR"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/klbr_layout"
+                style="@style/replikas_layout">
+
+                <ImageButton
+                    android:id="@+id/klbr_button"
+                    style="@style/image_button"
+                    android:src="@drawable/klbr"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/replikas_KLBR"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/flkr_layout"
+                style="@style/replikas_layout">
+
+                <ImageButton
+                    android:id="@+id/flkr_button"
+                    style="@style/image_button"
+                    android:src="@drawable/flkr"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/replikas_FLKR"/>
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/replikas_layout"/>
+
+            <LinearLayout
+                android:id="@+id/corrupted_layout"
+                style="@style/replikas_layout"
+                android:layout_marginRight="0dp"
+                android:layout_marginLeft="0dp">
+
+                <ImageButton
+                    android:id="@+id/corrupted_button"
+                    style="@style/image_button"
+                    android:src="@drawable/left_blank"/>
+
+                <TextView
+                    style="@style/text"
+                    android:textColor="@color/red"
+                    android:text="@string/replikas_corrupted"/>
+            </LinearLayout>
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>

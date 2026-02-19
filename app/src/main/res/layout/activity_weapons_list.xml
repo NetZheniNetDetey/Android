@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".WeaponsListActivity"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".MainMenuActivity"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/start_logo"
+            style="@style/logo"/>
+
+        <TextView
+            android:id="@+id/main_header"
+            style="@style/text"
+            android:text="@string/weapons_header"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"/>
+
+        <GridLayout
+            android:id="@+id/weapons_grid"
+            style="@style/grid"
+            android:columnCount="2">
+
+            <LinearLayout
+                android:id="@+id/pistol_layout"
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/pistol_button"
+                    style="@style/image_button"
+                    android:src="@drawable/pistol" />
+
+                <TextView
+                    style="@style/text"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp"
+                    android:text="@string/pistol" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/shotgun_layout"
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/shotgun_button"
+                    style="@style/image_button"
+                    android:src="@drawable/shotgun"/>
+
+                <TextView
+                    style="@style/text"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp"
+                    android:text="@string/shotgun" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/revolver_layout"
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/revolver_button"
+                    style="@style/image_button"
+                    android:src="@drawable/revolver"/>
+
+                <TextView
+                    style="@style/text"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp"
+                    android:text="@string/revolver" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/flare_gun_layout"
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/flare_gun_button"
+                    style="@style/image_button"
+                    android:layout_width="145dp"
+                    android:src="@drawable/flare_gun"/>
+
+                <TextView
+                    style="@style/text"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp"
+                    android:text="@string/flare_gun" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rifle_layout"
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/rifle_button"
+                    style="@style/image_button"
+                    android:layout_width="145dp"
+                    android:src="@drawable/rifle"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/rifle"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/submachine_gun_layout"
+                style="@style/weapons_layout">
+
+                <ImageButton
+                    android:id="@+id/submachine_gun_button"
+                    style="@style/image_button"
+                    android:layout_width="145dp"
+                    android:src="@drawable/submachine_gun"/>
+
+                <TextView
+                    style="@style/text"
+                    android:text="@string/submachine_gun"/>
+            </LinearLayout>
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>

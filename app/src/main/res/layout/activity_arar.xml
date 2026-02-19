@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ArarActivity"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:src="@drawable/arar_icon"
+            style="@style/logo"/>
+
+        <TextView
+            android:textSize="12pt"
+            style="@style/text_article"
+            android:text="@string/arar_header"/>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:src="@drawable/arar_big"/>
+
+            <TextView
+                android:textColor="@color/red"
+                style="@style/text_article"
+                android:text="@string/arar_description"/>
+        </LinearLayout>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/arar_text_main"/>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:layout_marginBottom="20dp"
+                android:src="@drawable/arar_art"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/arar_text"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

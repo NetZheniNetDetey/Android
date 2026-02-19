@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/main_layout">
+    <LinearLayout
+        android:id="@+id/main"
+        style="@style/main_layout"
+        tools:context=".MainMenuActivity">
+
+        <ImageView
+            android:id="@+id/start_logo"
+            style="@style/logo"/>
+
+        <TextView
+            android:id="@+id/main_header"
+            style="@style/text"
+            android:text="@string/main_header"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/replikas_button"
+            style="@style/button"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/replikas_button"/>
+        <Button
+            android:id="@+id/items_button"
+            style="@style/button"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/items_button"/>
+        <Button
+            android:id="@+id/world_button"
+            style="@style/button"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/world_button"/>
+        <Button
+            android:id="@+id/geshtalts_button"
+            style="@style/button"
+            android:layout_marginTop="10dp"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/geshtalts_button"/>
+        <Button
+            android:id="@+id/achievements_button"
+            style="@style/button"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/achievements_button"/>
+        <Button
+            android:id="@+id/endings_button"
+            style="@style/button"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/endings_button"/>
+        <Button
+            android:id="@+id/credits_button"
+            style="@style/button"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:text="@string/credits"/>
+    </LinearLayout>
+</ScrollView>

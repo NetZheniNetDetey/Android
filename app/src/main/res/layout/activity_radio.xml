@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RadioActivity"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            style="@style/logo"/>
+
+        <TextView
+            android:textSize="12pt"
+            style="@style/text_article"
+            android:text="@string/radio_module"/>
+
+        <ImageView
+            style="@style/image"
+            android:src="@drawable/radio_big"/>
+
+        <TextView
+            style="@style/text_endings"
+            android:text="@string/radio_location"/>
+
+        <LinearLayout
+            style="@style/article_layout">
+
+            <ImageView
+                style="@style/image"
+                android:layout_marginBottom="20dp"
+                android:src="@drawable/radio_location"/>
+
+            <TextView
+                style="@style/text_endings"
+                android:text="@string/radio_text"/>
+        </LinearLayout>
+
+        <HorizontalScrollView
+            style="@style/match_parent"
+            android:layout_marginTop="20dp">
+            <TableLayout
+                style="@style/match_parent">
+                <TableRow>
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/low_frequency"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/tuned_frequency"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/high_frequency"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/transcription"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/sound_file"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/description"/>
+                </TableRow>
+
+                <TableRow>
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/ninghty_eight"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/hundred"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/hundred_two"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/forecast"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/NONE"/>
+                </TableRow>
+
+                <TableRow>
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/hundred_fifty_four"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/hundred_sixty"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/hundred_sixty_six"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/long_transcription"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/NONE"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/door_receiver"/>
+                </TableRow>
+
+                <TableRow>
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/fifty"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/fifty"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/fifty_one"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/moon_code"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/NONE"/>
+
+                    <TextView
+                        style="@style/text_table"
+                        android:text="@string/moon_code_description"/>
+                </TableRow>
+            </TableLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+</ScrollView>
